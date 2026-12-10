@@ -20,8 +20,7 @@ const sections = {
   resume: `
        <div class="resume-section"> 
            <h1>Resume</h1>
-           <h2>Download my resume to explore my skills and experience in detail. I am always eager to discuss how my expertise can contribute to your team.</h2>
-           <a href="Resume.pdf" class="download-btn" download>Download Resume <i class="fas fa-download"></i></a>
+           <h2>A new CV is on the way. Until then, the best way to reach me is LinkedIn or email.</h2>
        </div>
   `,
   publications: `
